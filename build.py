@@ -63,7 +63,7 @@ STRUCTURED = {
             'name': 'TolRnce',
             'url': SITE,
             'logo': SITE + 'logo-512.png',
-            'email': 'hello@tolrnce.com',
+            'email': 'tolrncecadai@gmail.com',
         },
         {
             '@type': 'WebSite',
